@@ -1,0 +1,5 @@
+I previously removed the icons from the homepage. Then, you asked me to make the homepage interactive, and in doing so, some icons were re-introduced as part of the new interactive features (e.g., in the testimonials navigation). I also added a dark mode toggle and a subtle background animation. Most recently, I changed the background to light blue.
+
+Could you please clarify which icons you would like removed? Are you referring to the feature icons, the testimonial navigation icons, or something else?
+
+Also, if you'd like to retain the interactivity but remove specific icons, please let me know which ones. Or, if you'd prefer to revert to a previous state of the homepage, please specify that.

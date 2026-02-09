@@ -1,0 +1,66 @@
+2026-02-05 13:54:10 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '4.0.1'
+2026-02-05 13:54:10 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
+2026-02-05 16:22:50 - root - INFO - Starting Todo API application...
+2026-02-05 16:22:50 - root - INFO - Initializing database connections...
+2026-02-05 16:24:05 - root - INFO - Request: GET /
+2026-02-05 16:24:05 - root - INFO - Response: 200
+2026-02-05 16:24:06 - root - INFO - Request: GET /favicon.ico
+2026-02-05 16:24:06 - root - INFO - Response: 404
+2026-02-05 16:24:30 - root - INFO - Request: GET /
+2026-02-05 16:24:30 - root - INFO - Response: 200
+2026-02-05 16:24:48 - root - INFO - Request: GET /
+2026-02-05 16:24:48 - root - INFO - Response: 200
+2026-02-05 16:24:48 - root - INFO - Request: GET /favicon.ico
+2026-02-05 16:24:48 - root - INFO - Response: 404
+2026-02-05 16:26:06 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:26:06 - root - INFO - Response: 404
+2026-02-05 16:26:06 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:26:06 - root - INFO - Response: 404
+2026-02-05 16:29:06 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:29:06 - root - INFO - Response: 404
+2026-02-05 16:29:06 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:29:06 - root - INFO - Response: 404
+2026-02-05 16:33:17 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:33:17 - root - INFO - Response: 404
+2026-02-05 16:33:18 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:33:18 - root - INFO - Response: 404
+2026-02-05 16:33:24 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:33:24 - root - INFO - Response: 404
+2026-02-05 16:33:25 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:33:25 - root - INFO - Response: 404
+2026-02-05 16:36:30 - root - INFO - Request: GET /
+2026-02-05 16:36:30 - root - INFO - Response: 200
+2026-02-05 16:36:35 - root - INFO - Request: GET /
+2026-02-05 16:36:35 - root - INFO - Response: 200
+2026-02-05 16:36:50 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:36:50 - root - INFO - Response: 404
+2026-02-05 16:36:51 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:36:51 - root - INFO - Response: 404
+2026-02-05 16:37:39 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:37:39 - root - INFO - Response: 404
+2026-02-05 16:37:39 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:37:39 - root - INFO - Response: 404
+2026-02-05 16:38:01 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:38:01 - root - INFO - Response: 404
+2026-02-05 16:38:01 - root - INFO - Request: POST /v1/chat/completions
+2026-02-05 16:38:01 - root - INFO - Response: 404
+2026-02-08 14:11:18 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-02-08 14:11:18 - uvicorn.error - INFO - Started server process [3584]
+2026-02-08 14:11:18 - uvicorn.error - INFO - Waiting for application startup.
+2026-02-08 14:11:18 - root - INFO - Starting Todo API application...
+2026-02-08 14:11:18 - root - INFO - Initializing database connections...
+2026-02-08 14:11:18 - uvicorn.error - INFO - Application startup complete.
+2026-02-08 14:11:18 - uvicorn.error - ERROR - [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-02-08 14:11:18 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-08 14:11:18 - root - INFO - Shutting down Todo API application...
+2026-02-08 14:11:18 - uvicorn.error - INFO - Application shutdown complete.
+2026-02-08 14:12:15 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-02-08 14:12:15 - uvicorn.error - INFO - Started server process [14236]
+2026-02-08 14:12:15 - uvicorn.error - INFO - Waiting for application startup.
+2026-02-08 14:12:15 - root - INFO - Starting Todo API application...
+2026-02-08 14:12:15 - root - INFO - Initializing database connections...
+2026-02-08 14:12:15 - uvicorn.error - INFO - Application startup complete.
+2026-02-08 14:12:15 - uvicorn.error - ERROR - [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-02-08 14:12:15 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-08 14:12:15 - root - INFO - Shutting down Todo API application...
+2026-02-08 14:12:15 - uvicorn.error - INFO - Application shutdown complete.
